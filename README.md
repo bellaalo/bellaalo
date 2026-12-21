@@ -51,7 +51,7 @@ Add a verified LinkedIn profile URL here. Leave this comment in place until the 
 | [phishing-resistant-mfa-demo](https://github.com/bellaalo/phishing-resistant-mfa-demo) | Phishing-resistant MFA with FIDO2 and passkeys. |
 | [identity-threat-detection](https://github.com/bellaalo/identity-threat-detection) | Detecting identity-based threats. |
 
-**Also built:** [Deploy-a-Movie-App-on-AWS-Cloud-using-Jenkins](https://github.com/bellaalo/Deploy-a-Movie-App-on-AWS-Cloud-using-Jenkins) · [Jenkins-ci-cd-pipeline-app24](https://github.com/bellaalo/Jenkins-ci-cd-pipeline-app24) · Jenkins-ci-cd-pipeline-terraform · Hands-On-Infrastructure-as-Code-project · sample-docker · [Terraform-101](https://github.com/bellaalo/Terraform-101)
+**Also built:** [Deploy-a-Movie-App-on-AWS-Cloud-using-Jenkins](https://github.com/bellaalo/Deploy-a-Movie-App-on-AWS-Cloud-using-Jenkins) · Jenkins-ci-cd-pipeline-app24 · Jenkins-ci-cd-pipeline-terraform · Hands-On-Infrastructure-as-Code-project · sample-docker · Terraform-101
 
 <!--
 PLACEHOLDER — Certifications
