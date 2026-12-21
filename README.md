@@ -1,3 +1,5 @@
+Portfolio last refreshed December 2026
+
 # Issa Alombah
 
 **Senior Identity and Access Management (IAM) Architect | CyberArk | SailPoint | Microsoft Entra ID | Okta | Zero Trust**
