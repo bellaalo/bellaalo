@@ -49,8 +49,3 @@ Senior Zero Trust Architect and Identity Pillar subject-matter expert. I work wi
 | [identity-threat-detection](https://github.com/bellaalo/identity-threat-detection) | Detecting identity-based threats. |
 
 **Also built:** [Deploy-a-Movie-App-on-AWS-Cloud-using-Jenkins](https://github.com/bellaalo/Deploy-a-Movie-App-on-AWS-Cloud-using-Jenkins) · Jenkins-ci-cd-pipeline-app24 · Jenkins-ci-cd-pipeline-terraform · Hands-On-Infrastructure-as-Code-project · sample-docker · Terraform-101
-
-<!--
-PLACEHOLDER — Certifications
-Add only verified certifications here. Leave this comment in place until credentials are confirmed. Do not add issuers, dates, or credential names that are not verified.
--->
