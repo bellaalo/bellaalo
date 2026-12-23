@@ -6,11 +6,6 @@ Portfolio last refreshed December 2026
 
 Senior Zero Trust Architect and Identity Pillar subject-matter expert. I work with Okta, Microsoft Entra ID, CyberArk, and Amazon Cognito, with experience on AWS, Terraform, Jenkins CI/CD, and Docker. Based in Arizona. 
 
-<!--
-PLACEHOLDER — LinkedIn URL
-Add a verified LinkedIn profile URL here. Leave this comment in place until the URL is confirmed.
--->
-
 ## Skills
 
 **Identity protocols**
