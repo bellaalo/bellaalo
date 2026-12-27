@@ -6,11 +6,6 @@ Portfolio last refreshed December 2026
 
 Senior Zero Trust Architect and Identity Pillar subject-matter expert. I work with Okta, Microsoft Entra ID, CyberArk, and Amazon Cognito, with experience on AWS, Terraform, Jenkins CI/CD, and Docker. Based in Arizona. 
 
-<!--
-PLACEHOLDER — LinkedIn URL
-Add a verified LinkedIn profile URL here. Leave this comment in place until the URL is confirmed.
--->
-
 ## Skills
 
 **Identity protocols**
@@ -54,8 +49,3 @@ Add a verified LinkedIn profile URL here. Leave this comment in place until the 
 | [identity-threat-detection](https://github.com/bellaalo/identity-threat-detection) | Detecting identity-based threats. |
 
 **Also built:** [Deploy-a-Movie-App-on-AWS-Cloud-using-Jenkins](https://github.com/bellaalo/Deploy-a-Movie-App-on-AWS-Cloud-using-Jenkins) · Jenkins-ci-cd-pipeline-app24 · Jenkins-ci-cd-pipeline-terraform · Hands-On-Infrastructure-as-Code-project · sample-docker · Terraform-101
-
-<!--
-PLACEHOLDER — Certifications
-Add only verified certifications here. Leave this comment in place until credentials are confirmed. Do not add issuers, dates, or credential names that are not verified.
--->
